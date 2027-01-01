@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6A35A0"/>
+      <stop offset="1" stop-color="#46196C"/>
+    </linearGradient>
+    <clipPath id="body">
+      <path d="M512 330 C690 330 748 450 748 590 C748 740 650 826 512 826 C374 826 276 740 276 590 C276 450 334 330 512 330 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#background)"/>
+
+  <!-- Head and ear tufts -->
+  <path d="M262 214 C330 226 392 254 430 282 C482 268 542 268 594 282 C632 254 694 226 762 214 C772 300 764 350 748 392 C760 450 760 520 748 590 L276 590 C264 520 264 450 276 392 C260 350 252 300 262 214 Z" fill="#FDB927"/>
+  <!-- Body -->
+  <path d="M276 500 L748 500 L748 590 C748 740 650 826 512 826 C374 826 276 740 276 590 Z" fill="#FDB927"/>
+
+  <!-- Belly feathers -->
+  <g clip-path="url(#body)" fill="none" stroke="#552583" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M422 640 q30 34 60 0 q30 34 60 0 q30 34 60 0"/>
+    <path d="M452 702 q30 34 60 0 q30 34 60 0"/>
+    <path d="M482 764 q30 34 60 0"/>
+  </g>
+
+  <!-- Wings -->
+  <path d="M276 540 C250 640 282 744 372 796 C388 712 360 604 276 540 Z" fill="#E09A0B"/>
+  <path d="M748 540 C774 640 742 744 652 796 C636 712 664 604 748 540 Z" fill="#E09A0B"/>
+
+  <!-- Eyes -->
+  <circle cx="404" cy="436" r="112" fill="#FFFFFF"/>
+  <circle cx="620" cy="436" r="112" fill="#FFFFFF"/>
+  <circle cx="414" cy="440" r="66" fill="#552583"/>
+  <circle cx="610" cy="440" r="66" fill="#552583"/>
+  <circle cx="436" cy="416" r="20" fill="#FFFFFF"/>
+  <circle cx="632" cy="416" r="20" fill="#FFFFFF"/>
+
+  <!-- Beak -->
+  <path d="M470 500 Q512 478 554 500 L512 584 Z" fill="#552583"/>
+</svg>
